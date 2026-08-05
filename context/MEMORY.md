@@ -8,18 +8,18 @@
 
 <!-- Current work in progress. Drop bullets as work resolves. -->
 
-- (P-S2ENBVCJ) Merge gate sequence: stress test (must pass 5/5) → live-verify (final validation) → downstream execution (push, merge, memory flush, etc.).
-  <!-- source: review-promote, source_line: 1, sha1: 1311db5165599b27f064d945b04cd8ad2df3fc22477b42909dbfc5fb25ed55c5, write: user-explicit, trust: high, at: 2026-08-02T20:00:06Z -->
-- (P-M5D4HQFB) v0.6.4 release cut complete; all work on main (viewer, health nudge, CI retry, memory flush), CHANGELOG finalized to v0.6.4 dated 2026-08-02, suite green at 3903, ready for tag push.
-  <!-- source: review-promote, source_line: 1, sha1: 5cb81c2418b576c18ec3e5513129be9bd483f897b984c4aa2e68555886abf0f2, write: user-explicit, trust: high, at: 2026-08-02T20:00:11Z -->
-- (P-APAWB5FF) User found UI "ugly"; wants to research reference designs before finalizing design direction
-  <!-- source: auto-extract-session, source_line: 1, sha1: 738773b207335280f0a931136c85fc970bf8b7df999cdabb8996adbe342e4937, write: auto-extract, trust: high, at: 2026-08-03T13:10:38Z -->
-- (P-GCKYSG6J) User is actively working on visual design improvements for claude-memory-kit viewer, addressing flatness and visual hierarchy.
-  <!-- source: auto-extract-session, source_line: 1, sha1: 0fde0baa6d970742952e0d0bbc71f1ff82104963417fea9a338adc3eecb6e06e, write: auto-extract, trust: high, at: 2026-08-03T13:31:04Z -->
-- (P-FALJVHYa) Task 259 (live refresh via SSE) should ship in v0.6.6, not deferred to v0.7.0.
-  <!-- source: auto-extract-session, source_line: 1, sha1: b39974a1df059e0afe467393e008154ef77a4a5348129c244a637304fc6c7895, write: auto-extract, trust: high, at: 2026-08-03T13:58:31Z -->
-- (P-FYWRD52W) User's verdict on visual quality (reviewing screenshots) is the final done-criterion, not assistant judgment.
-  <!-- source: auto-extract-session, source_line: 1, sha1: 151dc9e5537068208258306374e77b79adb7728ae0993255efe751b404a2d182, write: auto-extract, trust: high, at: 2026-08-03T17:29:09Z -->
+- (P-GFNYFCJP) ADR-0023 deferred LLM-based edge derivation with a named trigger; Task 261 must revisit or fire trigger before proceeding.
+  <!-- source: review-promote, source_line: 1, sha1: e1c1f251b0cb9258ff62dc08a425ade84a40ef1f737d7854cf08792dee099056, write: user-explicit, trust: high, at: 2026-08-04T20:00:06Z -->
+- (P-E4CNE3PQ) Checks for existing work before proposing new features to avoid duplication.
+  <!-- source: review-promote, source_line: 1, sha1: 3fc0b2c5be61bd3b265e9bb89d0916359e3b4d9b88f28f52bc286dc62c1704a8, write: user-explicit, trust: high, at: 2026-08-04T20:00:07Z -->
+- (P-CLaTQKZK) that is why i hate the all "defer" stuff you always do, we always defer things and then it bits us in the us.
+  <!-- source: review-promote, source_line: 1, sha1: 846adc7e691b42767975fb4e9f81963ea924782ad4de0061a60f76caee9a309c, write: user-explicit, trust: high, at: 2026-08-04T20:00:09Z -->
+- (P-5QUPACFY) Identified specific Windows task scheduler settings causing cron failure (StopOnIdleEnd + RestartOnIdle=false)
+  <!-- source: review-promote, source_line: 1, sha1: 0a9cae32b92605125ec0a3d05340caa4327a853044949847e8cf46971a27846d, write: user-explicit, trust: high, at: 2026-08-04T20:00:10Z -->
+- (P-CVCZHPVZ) Semantic search has never been live-tested; all four live-verify scripts skip it entirely.
+  <!-- source: review-promote, source_line: 1, sha1: e78899ea7467424cbf83d653cf26cf484171da027d81e4efa8a7b96f72cfbfb7, write: user-explicit, trust: high, at: 2026-08-04T20:00:12Z -->
+- (P-N5MaaCMD) Bug is structurally invisible on fresh indices — rowids assigned in insert order line up by coincidence.
+  <!-- source: review-promote, source_line: 1, sha1: 752d9d0b80f8486ed9a8e0066c423d71d9202abe05a5e60a10ce619f337af93d, write: user-explicit, trust: high, at: 2026-08-04T20:00:13Z -->
 
 ## Environment Notes
 

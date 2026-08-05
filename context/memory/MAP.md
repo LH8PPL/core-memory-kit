@@ -4,7 +4,7 @@
 <!-- Browse this folder as an Obsidian vault. Each [[link]] opens a fact file. -->
 <!-- How to open + the read-vs-write rule: docs/OBSIDIAN.md -->
 
-Facts: 2208
+Facts: 2251
 
 ## feedback
 
@@ -83,7 +83,9 @@ Facts: 2208
 - [[project_v0-6-3-release-plan-task-queue]] — v0.6.3 Release Plan & Task Queue
 - [[project_user-chose-docs-drift-check-now-not-defe-2mszrdp7]] — User chose docs+drift-check now (not defer) — clear priority decision
 - [[project_context-snapshot-frozen-at-session-start]] — Context Snapshot Frozen at Session Start
+- [[project_cmk-reindex-foreign-key-constraint-bug]] — cmk reindex Foreign Key Constraint Bug
 - [[project_full-suite-on-code-review-fix-batch-comp-2phutyn3]] — Full suite on code-review fix batch completed successfully (exit code 0)
+- [[project_corrected-nightly-only-design-after-iden-2q77vlv5]] — Corrected nightly-only design after identifying cron reliability risks (Q6-Q7)
 - [[project_five-focus-questions-code-review-framework]] — Five Focus Questions Code Review Framework
 - [[project_fts5-query-sanitization-per-token-quoting-design]] — FTS5 Query Sanitization — Per-Token Quoting Design
 - [[project_health-whisper-structural-dependency-limit]] — Health Whisper — Structural Dependency Limit
@@ -124,6 +126,7 @@ Facts: 2208
 - [[project_task-236-counts-family-validation]] — Task 236: Counts Family Validation
 - [[project_expectation-resolution-gating]] — Expectation Resolution Gating
 - [[project_codeql-alerts-close-on-main-commit-not-npm-release]] — CodeQL Alerts Close on Main Commit, Not NPM Release
+- [[project_research-phase-2-ongoing-fetching-pai-pu-3at2gase]] — Research phase 2 ongoing—fetching PAI/Pulse tokens and screenshots as secondary
 - [[project_byte-preservation-as-hard-constraint-for-archive-splits]] — Byte-Preservation as Hard Constraint for Archive Splits
 - [[project_local-wiki-is-personal-only-wiki-file-pl-3bhcgqqt]] — local-wiki is personal-only wiki; file placement within project is flexible
 - [[project_task-236-enumeration-anti-pattern-prior-art-finding]] — Task 236: Enumeration Anti-Pattern (Prior-Art Finding)
@@ -149,6 +152,7 @@ Facts: 2208
 - [[project_asked-for-primary-source-verification-be-3kqhyaa2]] — Asked for primary-source verification before accepting confident-but-unsourced c
 - [[project_v0-4-4-build-order]] — v0.4.4 Build Order
 - [[project_v0-4-3-release-verification-process]] — v0.4.3 Release & Verification Process
+- [[project_stale-edges-built-at-sentinel-bug]] — Stale edges_built_at Sentinel Bug
 - [[project_task-248-reframed-the-user-s-design-call-2026-07-22-the-pre]] — Task 248 reframed (the user's design call, 2026-07-22): the pre-existing-orphane
 - [[project_v0-6-2-release-is-gated-on-your-approval-3qukr7hj]] — v0.6.2 release is gated on your approval; carries breaking Node-20-drop; follows
 - [[project_wants-octopoda-os-captured-durably-just-3rqptzet]] — wants Octopoda-OS captured durably ("just so i dont forget")
@@ -164,6 +168,7 @@ Facts: 2208
 - [[project_ebusy-during-cmk-upgrade-stale-process-diagnosis]] — EBUSY During cmk Upgrade — Stale Process Diagnosis
 - [[project_adr-0017-ready-for-adoption-decision]] — ADR-0017 Ready for Adoption Decision
 - [[project_codeql-prototype-pollution-guard-recognition]] — CodeQL Prototype-Pollution Guard Recognition
+- [[project_asked-for-verification-of-whether-cron-h-3x346vp3]] — Asked for verification of whether cron has run, driving concrete investigation
 - [[project_kiro-cli-agent-config-goes-to-aws-amazonq-cli-agents-amazon]] — Kiro CLI agent-config goes to ~/.aws/amazonq/cli-agents/ (Amazon Q's real locati
 - [[project_kiro-requires-full-restart-to-load-updated-hooks]] — Kiro Requires Full Restart to Load Updated Hooks
 - [[project_python-backend-convention-layered-archit-42t3nclq]] — Python backend convention—layered architecture with `api/services/repositories/s
@@ -172,6 +177,7 @@ Facts: 2208
 - [[project_node-direct-mcp-invocation-workaround-applied-but-unvalidate]] — node-direct MCP invocation workaround — applied but unvalidated in kiro-cli UI
 - [[project_handler-test-coverage-gap-error-exit-branches]] — Handler Test Coverage Gap: Error/Exit Branches
 - [[project_bom-handling-in-config-file-readers]] — BOM Handling in Config File Readers
+- [[project_design-pass-planned-for-cmk-v0-6-6-ui-polish]] — Design Pass Planned for cmk v0.6.6 UI Polish
 - [[project_architecture-review-priorities-and-the-persona-routing-into]] — architecture review priorities and the persona-routing-into-151 fold
 - [[project_paper-trail-convention-tasks-md-as-single-source-of-truth]] — Paper Trail Convention: Tasks.md as Single Source of Truth
 - [[project_github-issues-auto-close-when-supply-cha-47rhywda]] — GitHub issues auto-close when supply-chain surface is clean, preventing alert fa
@@ -182,6 +188,7 @@ Facts: 2208
 - [[project_zero-loss-archive-verification-method]] — Zero-Loss Archive Verification Method
 - [[project_tasks-should-be-pinned-to-actual-version-4al3bzxw]] — Tasks should be pinned to actual versions, not left vague or undocumented.
 - [[project_always-verify-installed-files-behavioral-4bbpnlmv]] — Always verify installed files + behavioral tests, not just tarball contents — th
+- [[project_windows-task-scheduler-settings-prevent-opportunistic-cron-e]] — Windows Task Scheduler Settings Prevent Opportunistic Cron Execution
 - [[project_v0-5-2-release-code-complete-awaiting-final-ci]] — v0.5.2 Release — Code-Complete, Awaiting Final CI
 - [[project_this-gate-test-uses-cmk-install-with-sem-4cakqaq7]] — This gate test uses `cmk install --with-semantic`, enabling hybrid semantic sear
 - [[project_approved-cleanup-and-ready-to-proceed-to-4d76wxzp]] — Approved cleanup and ready to proceed to next phase (VS Code on cut-gate16)
@@ -263,6 +270,7 @@ Facts: 2208
 - [[project_on-another-subject-i-dont-know-why-but-i-5cr4p996]] — on another subject i dont know why but i always file like we are missing on the
 - [[project_questioning-whether-their-approach-is-wr-5cxrtfvp]] — Questioning whether their approach is wrong, if there's a bug, or if the system
 - [[project_live-test-workflow-for-kiro-cli-project-fix]] — Live test workflow for kiro-cli --project fix
+- [[project_d-298-nightly-cron-failure-mode]] — D-298 — Nightly Cron Failure Mode
 - [[project_autonomous-loop-catches-failures-not-successes]] — Autonomous Loop Catches Failures, Not Successes
 - [[project_reference-implementation-alignment-strategy]] — Reference Implementation Alignment Strategy
 - [[project_expects-tool-recommendations-backed-by-v-5gy3kt29]] — Expects tool recommendations backed by verification of actual tool behavior, not
@@ -272,6 +280,7 @@ Facts: 2208
 - [[project_binding-rule-readme-line-for-user-facing-features]] — Binding Rule – README Line for User-Facing Features
 - [[project_better-sqlite3-is-a-native-binary-test-c-5kl5ukae]] — Better-sqlite3 is a native binary; test changes before merge.
 - [[project_context-buffer-stabilization-19-systems-classified-by-approa]] — Context Buffer Stabilization: 19 Systems Classified by Approach
+- [[project_aged-corpus-harness-reusable-methodology]] — Aged-Corpus Harness (Reusable Methodology)
 - [[project_v0-3-3-bug-semantic-backend-attempted-for-keyword-only-decis]] — v0.3.3 Bug — Semantic Backend Attempted for Keyword-Only Decisions Scope
 - [[project_pre-release-ci-gate]] — Pre-Release CI Gate
 - [[project_design-correction-project-flag-is-outside-chat-not-model-in]] — design-correction-project-flag-is-outside-chat-not-model-in-chat-command
@@ -357,6 +366,7 @@ Facts: 2208
 - [[project_name-guard-validator-skips-untracked-files]] — Name Guard Validator Skips Untracked Files
 - [[project_v0-6-3-lane-pr-composition-and-release-purposes]] — v0.6.3 Lane PR Composition and Release Purposes
 - [[project_register-crons-for-staleness-starvation-prevention]] — Register Crons for Staleness/Starvation Prevention
+- [[project_wants-empirical-data-from-other-projects-6vh7gqyn]] — Wants empirical data from other projects before deciding on link-cap threshold (
 - [[project_windows-npm-uninstall-better-sqlite3-node-lock]] — Windows npm Uninstall – better_sqlite3.node Lock
 - [[project_compression-spiral-bug-at-three-identical-call-sites]] — Compression Spiral Bug at Three Identical Call Sites
 - [[project_v0-5-3-learn-loop-phase-2-the-user-chose-queue-order-over-v0]] — v0.5.3 = learn-loop Phase 2 (the user chose queue order over v0.6.0 on 2026-07-1
@@ -475,6 +485,7 @@ Facts: 2208
 - [[project_kiro-cli-agent-configuration-and-verification]] — Kiro-CLI Agent Configuration and Verification
 - [[project_core-memory-kit-solves-discipline-not-storage]] — Core Memory Kit Solves Discipline, Not Storage
 - [[project_sonarcloud-coverage-gate-threshold]] — SonarCloud Coverage Gate Threshold
+- [[project_link-density-disparity-by-fact-type-in-core-memory-kit]] — Link Density Disparity by Fact Type in core-memory-kit
 - [[project_proactively-seeks-good-ideas-and-practic-9gqspn2c]] — Proactively seeks good ideas and practices from peer/sibling projects to steal o
 - [[project_agentspawn-hook-verified-firing-d-198-co-9hax6lax]] — agentSpawn hook verified firing; D-198 configuration fix confirmed working; Kiro
 - [[project_release-validation-gate-structure]] — Release Validation Gate Structure
@@ -570,6 +581,7 @@ Facts: 2208
 - [[project_release-workflow-tag-timing-after-gates]] — Release Workflow: Tag Timing (After Gates)
 - [[project_connectionmanager-class-with-broadcast-p-anj3mxfk]] — ConnectionManager class with broadcast pattern for WebSocket message distributio
 - [[project_memclaw-s-oracle-free-failure-loop-reference-architecture]] — Memclaw's Oracle-Free Failure Loop (Reference Architecture)
+- [[project_user-found-ui-ugly-wants-to-research-ref-apawb5ff]] — User found UI "ugly"; wants to research reference designs before finalizing desi
 - [[project_p-res031cg-malformed-file-recovery-plan]] — P-RES031CG Malformed File Recovery Plan
 - [[project_md007-is-model-output-indent-not-provenance-format]] — md007-is-model-output-indent-not-provenance-format
   - related: [[project_scratchpad-provenance-format-resolved-keep-inline]], `real-markdownlint-output-on-memory-MD007-not-MD013`
@@ -631,6 +643,7 @@ Facts: 2208
 - [[project_windows-powershell-doesn-t-expand-in-npm-bfmab3gz]] — Windows PowerShell doesn't expand `*` in npm install paths; use explicit filenam
 - [[project_decisions-md-is-the-decision-journal-tas-bftduaqt]] — DECISIONS.md is the decision journal; Task 159 makes it auto-update automaticall
 - [[project_user-questioned-the-decision-to-mirror-n-bfvneyaq]] — User questioned the decision to mirror npm README to root's lean structure, impl
+- [[project_pr-338-open-with-codeql-sonar-checks-act-bfw296wg]] — PR #338 open with CodeQL/Sonar checks active; v0.6.5 release pending on green
 - [[project_verifies-whether-proper-tools-cmk-kit-vs-bgac9pqx]] — Verifies whether proper tools (cmk kit) vs shortcuts (bash) were used — indicate
 - [[project_task-233-adr-0024-memory-search-fix-via-evidence-bearing-hin]] — Task 233 (ADR-0024): Memory-search fix via evidence-bearing hints
 - [[project_youtube-to-slide-foreign-format-fact-file-pre-existing-not-r]] — youtube-to-slide foreign-format fact file — pre-existing, not rename-related
@@ -837,6 +850,8 @@ Facts: 2208
 - [[project_d-293-with-semantic-on-large-corpora-cau-e6txlfhn]] — D-293: --with-semantic on large corpora caused 8.8GB memory freeze; now fixed; w
 - [[project_v0-6-2-release-state-and-task-risk-assessment]] — v0.6.2 Release State and Task Risk Assessment
 - [[project_observability-first-approach-captures-re-e7al69yl]] — observability-first approach — captures real failure data before implementing de
+- [[project_embedding-index-corruption-discovered]] — Embedding Index Corruption Discovered
+- [[project_user-approved-filing-task-261-and-procee-e96m7gp9]] — User approved filing Task 261 and proceeding to grill the write-time fact linkin
 - [[project_hc-10-proactive-dead-cron-detection-question-7]] — HC-10: Proactive Dead Cron Detection (Question 7)
 - [[project_v0-5-2-release-complete]] — v0.5.2 Release Complete
 - [[project_kiro-gate-v0-5-0-session-1-privacy-screen-all-core-surfaces]] — Kiro gate v0.5.0 Session 1: privacy screen + all core surfaces PASS; 3 paths need a targeted follow-up turn
@@ -867,6 +882,7 @@ Facts: 2208
 - [[project_cooldown-marker-bug-fires-on-both-success-and-failure]] — Cooldown Marker Bug — Fires on Both Success and Failure
 - [[project_kit-is-working-correctly-cmk-doctor-repo-ejy4trlg]] — Kit is working correctly; cmk doctor reports 12 PASS/0 FAIL with 55 observations
 - [[project_sonarcloud-quality-gate-posts-as-github-check-runs-not-workf]] — SonarCloud Quality Gate Posts as GitHub Check Runs, Not Workflows
+- [[project_cron-registration-is-separate-and-optional-by-design]] — Cron Registration is Separate and Optional by Design
 - [[project_main-ci-green-after-d-306-merge-exit-cod-ekwh25s2]] — Main CI green after D-306 merge (exit code 0); all code work verified and staged
 - [[project_prefers-to-limit-research-scope-and-skip-em6g7q53]] — Prefers to limit research scope and skip deep-reading when signal-to-noise is lo
 - [[project_windows-sqlite-dll-lock-from-running-mcp-server]] — Windows SQLite DLL Lock from Running MCP Server
@@ -886,6 +902,7 @@ Facts: 2208
 - [[project_npm-install-works-with-claude-code-open-in-this-repo]] — npm install works with Claude Code open in this repo
 - [[project_feature-section-brevity-enforcement]] — Feature Section Brevity Enforcement
 - [[project_two-phase-release-commit-gate-then-tag-publish]] — Two-Phase Release: Commit/Gate, Then Tag/Publish
+- [[project_memory-browser-ui-is-very-dull-and-needs-ewamm7zj]] — Memory browser UI is "very dull" and needs visual impact improvements
 - [[project_sonarcloud-server-side-analysis-scope-cannot-be-overridden-r]] — SonarCloud Server-Side Analysis Scope Cannot Be Overridden Repo-Side
 - [[project_okf-v0-1-googlecloudplatform-knowledge-catalog-is-a-vendor-n]] — OKF v0.1 (GoogleCloudPlatform/knowledge-catalog) is a vendor-neutral spec: markd
 - [[project_powershell-utf-8-display-artifact-in-cmk-cut-gate-validation]] — PowerShell UTF-8 Display Artifact in cmk Cut-Gate Validation
@@ -911,6 +928,7 @@ Facts: 2208
 - [[project_e1-cold-open-test-persona-wedge-successful]] — E1 Cold-Open Test — Persona Wedge Successful
 - [[project_plan-the-user-2026-06-21-do-the-manual-kiro-live-capture-tes]] — Plan (the user, 2026-06-21): do the manual Kiro live-capture test ONCE, after AL
 - [[project_v0-5-1-release-pr-282-must-merge-before-tag]] — v0.5.1 Release: PR #282 Must Merge Before Tag
+- [[project_task-259-live-refresh-via-sse-should-shi-faljvhya]] — Task 259 (live refresh via SSE) should ship in v0.6.6, not deferred to v0.7.0.
 - [[project_cmk-fix-verification-workflow-fresh-folder-v0-4-1]] — CMK Fix Verification Workflow (Fresh Folder, v0.4.1)
 - [[project_sessionstart-hook-requires-reopen-after-install]] — SessionStart Hook Requires Reopen After Install
 - [[project_map-module-sort-determinism-localecompare-banned-explicit-or]] — Map Module Sort Determinism — localeCompare Banned, Explicit Ordering Required
@@ -964,12 +982,15 @@ Facts: 2208
 - [[project_release-workflow-validation-changelog-consistency-tag-and-pu]] — Release Workflow: Validation, CHANGELOG Consistency, Tag, and Publish
 - [[project_claude-cmd-shim-workaround-in-local-bin]] — Claude.cmd Shim Workaround in .local/bin
 - [[project_cmk-forget-as-safe-fact-removal-method]] — cmk forget as Safe Fact Removal Method
+- [[project_cmk-viewer-page-html-file-and-css-organization]] — cmk Viewer Page HTML File and CSS Organization
 - [[project_documentation-map-spine-drifts-while-decision-log-stays-curr]] — Documentation-map Spine drifts while DECISION-LOG stays current
 - [[project_two-pass-review-catches-concurrency-bugs]] — Two-Pass Review Catches Concurrency Bugs
+- [[project_user-s-verdict-on-visual-quality-reviewi-fywrd52w]] — User's verdict on visual quality (reviewing screenshots) is the final done-crite
 - [[project_install-agent-mjs-non-global-regex-allows-duplicated-managed]] — install-agent.mjs Non-Global Regex Allows Duplicated Managed Blocks
 - [[project_cmk-disable-semantic-environment-variable]] — CMK_DISABLE_SEMANTIC Environment Variable
 - [[project_v0-3-2-scope-correction-dedup]] — v0.3.2 Scope Correction Dedup
 - [[project_d-390-multi-agent-architecture-active-configuration]] — D-390 Multi-Agent Architecture (Active Configuration)
+- [[project_embedding-corruption-bug-fixed-86-7-of-facts-held-wrong-embe]] — Embedding Corruption Bug Fixed (86.7% of Facts Held Wrong Embedding)
 - [[project_post-merge-ship-workflow-sequence]] — Post-Merge Ship Workflow Sequence
 - [[project_advisory-acceptance-policy-dead-code-exception-class]] — Advisory Acceptance Policy — Dead-Code Exception Class
 - [[project_d-144-housekeeping-is-the-post-task-129-fams2ltw]] — D-144 (housekeeping) is the post-Task-129 step in the remaining v0.3.x queue
@@ -1003,6 +1024,7 @@ Facts: 2208
 - [[project_avoid-test-folder-contamination-during-agent-sessions]] — Avoid Test Folder Contamination During Agent Sessions
 - [[project_mcp-approval-scope-is-per-agent-not-project-wide]] — MCP Approval Scope is Per-Agent, Not Project-Wide
 - [[project_stress-test-suite-timing]] — Stress Test Suite Timing
+- [[project_user-is-actively-working-on-visual-desig-gckysg6j]] — User is actively working on visual design improvements for claude-memory-kit vie
 - [[project_wants-to-reduce-token-usage-by-using-fab-gcqfaxgc]] — Wants to reduce token usage by using Fable 5 as orchestrator, delegating impleme
 - [[project_the-about-section-was-missing-codex-ment-gctubhqa]] — The About section was missing Codex mention; it should list all four supported a
 - [[project_version-0-3-3-release-cut-gate16-test-session-state]] — Version 0.3.3 Release — cut-gate16 Test Session State
@@ -1043,6 +1065,7 @@ Facts: 2208
   - related: [[project_d198-shipped-pr225-kiro-cli-capture-inject-proven-live]], `FINAL-mcp-popup-is-kiro-cli-wraps-all-mcp-in-cmd-exe-not-kit-bug`
 - [[project_memory-kit-workflows-integration-surface]] — Memory Kit + Workflows Integration Surface
 - [[project_standing-outward-step-rule]] — Standing Outward-Step Rule
+- [[project_graphify-is-a-familiar-reference-but-use-gsmzr6gc]] — Graphify is a familiar reference but user is uncertain about adopting its aesthe
 - [[project_external-proof-allowed-tools-for-mcp-tools-is-a-known-unreso]] — External proof: allowed-tools for MCP tools is a known unresolved CC bug (#17499, #18837→#14956 cluster)
 - [[project_requires-overflow-handling-be-comprehens-gsrn46vv]] — Requires overflow handling be comprehensive — don't shift problem from now.md to
 - [[project_next-step-is-a-choice-build-parity-legs-gtcnzeck]] — Next step is a choice: build parity legs first, or resume live cut-gate first to
@@ -1281,6 +1304,7 @@ Facts: 2208
 - [[project_deep-reader-analysis-phase-of-kit-design]] — Deep-Reader Analysis Phase of Kit Design
 - [[project_mk-expand-t-path-redactions-log-vulnerability-fix]] — mk_expand `T:` Path Redactions.log Vulnerability & Fix
 - [[project_rununinstall-branch-coverage-map]] — runUninstall Branch Coverage Map
+- [[project_release-publishing-workflow-via-git-tags]] — Release Publishing Workflow via Git Tags
 - [[project_do-not-include-license-contributing-chan-llfcmsdm]] — Do not include LICENSE/CONTRIBUTING/CHANGELOG sections in README; those have ded
 - [[project_the-kit-s-four-step-method-1-who-2-how-3-llkxcxc7]] — The kit's four-step method: (1) who, (2) how, (3) fit-filter, (4) draw-the-machi
 - [[project_release-workflow-and-commands-for-production]] — Release Workflow and Commands for Production
@@ -1296,6 +1320,7 @@ Facts: 2208
 - [[project_session-state-2026-07-18-pre-compact-checkpoint-v0-5-5-publi]] — Session-state 2026-07-18 (pre-compact checkpoint): v0.5.5 PUBLISHED (231/230/96/
 - [[project_gate-testing-isolated-throwaway-folders]] — Gate Testing — Isolated Throwaway Folders
 - [[project_autopilot-grant-practice]] — Autopilot Grant Practice
+- [[project_memory-browser-ui-design-research]] — Memory Browser UI Design Research
 - [[project_gate-cli-detection-checks-on-research-findings-to-prevent-fa]] — Gate CLI-detection checks on research findings to prevent false positives
 - [[project_user-approved-rule-commit-at-9-context-r-lqghexkc]] — User approved rule commit at 9% context remaining; indicates pragmatic preferenc
 - [[project_task-classification-and-audit-system]] — Task Classification and Audit System
@@ -1326,12 +1351,14 @@ Facts: 2208
 - [[project_layered-backend-pattern]] — Layered Backend Pattern
 - [[project_reject-ponytail-plugin-philosophical-conflict-with-project-d]] — Reject ponytail plugin; philosophical conflict with project design
 - [[project_v0-4-1-release-gate-workflow]] — v0.4.1 Release & Gate Workflow
+- [[project_w2-semantic-live-test-at-cut-gate]] — W2 Semantic Live Test at Cut-Gate
 - [[project_security-suppression-process]] — Security Suppression Process
 - [[project_confirms-d-277-decision-warn-at-install-m3ka2whh]] — Confirms D-277 decision "Warn at install + doctor, degrade to file-only" for mis
 - [[project_hot-path-hook-latency-anti-pattern]] — Hot-Path Hook Latency Anti-Pattern
 - [[project_this-project-is-for-kiro-cli-only-not-id-m4lcgcgw]] — This project is for kiro-cli only, not IDE
 - [[project_mcp-preflight-project-install-vs-global-upgrade]] — MCP Preflight — Project Install vs Global Upgrade
 - [[project_two-distinct-memory-recall-mechanisms-in-the-kit]] — Two Distinct Memory-Recall Mechanisms in the Kit
+- [[project_v0-6-4-release-cut-complete-all-work-on-m5d4hqfb]] — v0.6.4 release cut complete; all work on main (viewer, health nudge, CI retry, m
 - [[project_windows-eperm-in-test-150-cleanup-diagnosed-fixed]] — Windows EPERM in Test-150 Cleanup (Diagnosed & Fixed)
 - [[project_decisions-must-be-explicit-and-timely-wh-m5qh6q2e]] — Decisions must be explicit and timely — "when ready" is not a decision gate
 - [[project_validator-validate-node-pin-mjs-now-has-m694w947]] — Validator `validate-node-pin.mjs` now has 10 test cases; was previously untested
@@ -1359,6 +1386,7 @@ Facts: 2208
 - [[project_user-owns-release-tag-push]] — User Owns Release Tag Push
 - [[project_four-tier-rename-execution-structure]] — Four-tier rename execution structure
 - [[project_npm-pack-global-install-for-artifact-testing-0b]] — npm pack + Global Install for Artifact Testing (§0b)
+- [[project_dogfooding-repo-s-aged-semantic-index-available-for-integrat]] — Dogfooding Repo's Aged Semantic Index Available for Integration Testing
 - [[project_cut-gate-testing-guide-manual-release-qa]] — Cut-Gate Testing Guide (Manual Release QA)
 - [[project_v0-6-3-feature-and-fix-summary]] — v0.6.3 Feature and Fix Summary
 - [[project_sessionstart-hook-ceiling-constrains-synchronous-operations]] — SessionStart Hook Ceiling Constrains Synchronous Operations
@@ -1415,6 +1443,7 @@ Facts: 2208
 - [[project_kiro-ide-hooks-are-a-better-fit-for-the-kit-than-i-first-con]] — Kiro IDE hooks are a BETTER fit for the kit than I first concluded (verified acr
 - [[project_global-binary-lag-after-code-merge]] — Global Binary Lag After Code Merge
 - [[project_workflow-green-release-commit-checks-green]] — Workflow Green ≠ Release Commit Checks Green
+- [[project_markdown-tokenizer-is-security-critical-n4k4nva6]] — Markdown tokenizer is security-critical component (XSS threat on untrusted fact
 - [[project_cut-gate-review-process]] — Cut-Gate Review Process
 - [[project_test-prompts-should-use-natural-language-n5npmlyy]] — Test prompts should use natural language with subtle behavioral triggers, not ex
 - [[project_direction-2-path-harvesting-bug-was-pull-n5vvvcv2]] — Direction-2 path-harvesting bug: was pulling paths from narrative prose, would f
@@ -1434,6 +1463,7 @@ Facts: 2208
 - [[project_tool-quirks-discovered-in-v0-4-3-testing]] — Tool Quirks Discovered in v0.4.3 Testing
 - [[project_tests-excluded-from-sonarcloud-analysis]] — Tests Excluded From SonarCloud Analysis
 - [[project_user-questioned-whether-the-update-task-ndwkvj27]] — User questioned whether the update task is necessary and doesn't remember the or
+- [[project_critical-bug-validation-regression-test-must-fail-real-data]] — Critical Bug Validation — Regression Test Must Fail + Real-Data Proof
 - [[project_mcp-tool-auto-approve-d-196-merged-but-requires-artifact-reb]] — MCP Tool Auto-Approve (D-196) Merged But Requires Artifact Rebuild for Live Sessions
 - [[project_user-prefers-rapid-execution-do-it-why-w-nfjfmjtt]] — User prefers rapid execution ("do it, why wait?" and "why not just do it now?" s
 - [[project_task-205-preflight-fires-on-wrong-trigger-design-flaw]] — Task 205 Preflight Fires on Wrong Trigger (Design Flaw)
@@ -1546,6 +1576,7 @@ Facts: 2208
 - [[project_user-always-reinstalls-npm-while-claude-q7yrkuf6]] — User always reinstalls npm while Claude Code is open; established workflow that
 - [[project_don-t-ask-permission-to-log-decisions-fl-q9fsuc96]] — Don't ask permission to log decisions, flip checkboxes (task tracking), or maint
 - [[project_derive-vs-stamp-design-rule]] — Derive-vs-Stamp Design Rule
+- [[project_reviewer-session-limits-codeql-sonar-osv]] — Reviewer Session Limits (CodeQL/Sonar/osv)
 - [[project_verified-clean-security-areas]] — Verified Clean Security Areas
 - [[project_kiro-hook-trust-system-configuration-d-194]] — Kiro Hook Trust System Configuration (D-194)
 - [[project_behavioral-gate-standard-pattern-v0-3-3]] — Behavioral Gate Standard Pattern (v0.3.3)
@@ -1599,8 +1630,10 @@ Facts: 2208
 - [[project_will-defer-full-rename-until-multi-harne-r4ceewgs]] — Will defer full rename until multi-harness support is proven real, not just plan
 - [[project_authority-preamble-is-the-key-behavioral-lever-in-memory-inj]] — Authority Preamble Is the Key Behavioral Lever in Memory Injection
 - [[project_coverage-gate-fix-workflow]] — Coverage Gate Fix Workflow
+- [[project_tasks-25-and-143-already-built-similarit-r6vjlyay]] — Tasks 25 and 143 already built similarity detection with measured, production-re
 - [[project_values-code-reuse-questions-why-kiro-int-r6wkxmbk]] — Values code reuse; questions why Kiro integration differs from Claude Code integ
 - [[project_challenges-the-reasoning-they-avoid-it-w-r7yx4wlu]] — Challenges the reasoning: "they avoid it" ≠ "we're ahead"; other systems may sim
+- [[project_powershell-silently-parses-stash-0-as-ha-r9qn2j4g]] — PowerShell silently parses `stash@{0}` as hashtable literal when unquoted; quoti
 - [[project_research-notes-indexed-via-research-index-not-documentation]] — Research Notes Indexed via Research INDEX, Not DOCUMENTATION-MAP
 - [[project_graph-database-feature-purpose-memory-lens-not-storage]] — Graph Database Feature Purpose: Memory Lens, Not Storage
 - [[project_kiro-mcp-autoapprove-missing-cut-blocker]] — kiro-mcp-autoapprove-missing-cut-blocker
@@ -1634,6 +1667,7 @@ Facts: 2208
 - [[project_quality-gate-failed-on-3-new-code-issues-rplgfun5]] — Quality Gate failed on 3 new-code issues: (1) bidirectional character in securit
 - [[project_recurring-npm-registry-timeouts-in-ci-workflows]] — Recurring npm-registry Timeouts in CI Workflows
 - [[project_cmk-version-bumping-convention]] — CMK Version Bumping Convention
+- [[project_reference-design-cm-viewer-template-html-rqmx733n]] — Reference design: `cm-viewer-template.html` (repo root) or localhost:37777 live;
 - [[project_testing-verification-levels]] — Testing Verification Levels
 - [[project_health-check-hc-12-deletion-cascade-verification]] — Health Check HC-12 — Deletion cascade verification
 - [[project_fix-for-scope-decisions-warning-bug-in-memory-search]] — Fix for `--scope decisions` Warning Bug in Memory Search
@@ -1660,6 +1694,7 @@ Facts: 2208
 - [[project_kiro-hook-activation-and-git-commit-cycle]] — Kiro Hook Activation and Git Commit Cycle
 - [[project_actual-linter-output-is-md007-not-assume-ra5d4f96]] — Actual linter output is MD007 (not assumed MD013/MD033/MD041); fix: committed co
 - [[project_v0-5-3-roadmap-learn-loop-phase-2-confidence-gated-search-bl]] — v0.5.3 Roadmap — Learn-loop Phase 2, Confidence-Gated Search Blend First
+- [[project_merge-gate-sequence-stress-test-must-pas-s2enbvcj]] — Merge gate sequence: stress test (must pass 5/5) → live-verify (final validation
 - [[project_research-faithful-design-in-sweep-order-implementation]] — Research-Faithful Design in Sweep Order Implementation
 - [[project_expects-claims-substantiated-through-sou-s43cb7un]] — Expects claims substantiated through source inspection (code, configs, memory fi
 - [[project_claude-code-mcp-deferred-tool-race-issue-42148]] — Claude Code MCP Deferred-Tool Race (Issue #42148)
@@ -1704,6 +1739,7 @@ Facts: 2208
 - [[project_v0-5-0-release-workflow-stress-commit-push-pr-merge-repack-g]] — v0.5.0 Release Workflow: Stress → Commit → Push → PR → Merge → Repack → Gate
 - [[project_ide-to-autonomous-spectrum-same-loop-richer-signals]] — IDE-to-Autonomous Spectrum: Same Loop, Richer Signals
 - [[project_tombstone-auto-recall-design-decision]] — Tombstone Auto-Recall Design Decision
+- [[project_wave-2-plan-implement-token-system-tier-sv2ftele]] — Wave-2 plan: implement token system + tier-accented cards (P/L/U), inline CSS, z
 - [[project_test-artifacts-can-contaminate-fresh-install-testing]] — Test artifacts can contaminate fresh-install testing
 - [[project_test-pattern-dependency-injection-to-avoid-model-load]] — Test Pattern: Dependency Injection to Avoid Model Load
 - [[project_kiro-cli-agent-tools-field-configuration-fix]] — Kiro-CLI Agent `tools` Field Configuration Fix
@@ -1743,20 +1779,24 @@ Facts: 2208
   - related: [[project_d-292-resolved-all-three-agent-gates-block-the-v0-5-0-tag-co]], [[project_kiro-gate-v0-5-0-verdict-pass-the-kit-works-on-kiro]]
 - [[project_kiro-bug-5873-blocks-manual-mk-remember-tbktt7fs]] — Kiro bug #5873 blocks manual `mk_remember` tool from routing to custom assistant
 - [[project_diagnostic-test-statement-for-skill-capture]] — Diagnostic Test Statement for Skill Capture
+- [[project_similarity-detection-infrastructure-tasks-25-143]] — Similarity Detection Infrastructure (Tasks 25, 143)
 - [[project_false-embedder-unavailable-alert-on-scope-decisions]] — False "Embedder Unavailable" Alert on --scope decisions
 - [[project_cold-start-test-for-persona-architecture-transfer]] — Cold-Start Test for Persona Architecture Transfer
 - [[project_core-philosophy-of-the-kit]] — Core Philosophy of the Kit
+- [[project_questions-unsourced-technical-claims-exp-tdlqkbse]] — Questions unsourced technical claims; expects recommendations to cite sources wi
 - [[project_convergent-design-validation-external-system-mirrors-kit-arc]] — Convergent Design Validation — External System Mirrors Kit Architecture
 - [[project_pre-commit-hook-sanitizes-fact-files-for-security]] — Pre-commit Hook Sanitizes Fact Files for Security
 - [[project_you-re-challenging-a-silent-drift-v0-4-x-te9svr6n]] — You're challenging a silent drift: v0.4.x was supposed to be the breadth lane (a
 - [[project_global-cmk-artifact-version-and-template-sync]] — Global `cmk` Artifact Version and Template Sync
 - [[project_task-257-data-durability-commitments]] — Task 257 Data-Durability Commitments
+- [[project_task-260-visual-pass-completed-with-all-tetwufps]] — Task 260 visual pass completed with all gates passing: 3916 full suite green, 5/
 - [[project_prefers-actual-version-lanes-v0-6-0-v0-7-tev46ca9]] — Prefers actual version lanes (v0.6.0, v0.7.0, etc.) over "future 0.5.x" placehol
 - [[project_d-388-project-discipline-document-unreachable-code]] — D-388 Project Discipline: Document Unreachable Code
 - [[project_field-wide-headless-llm-pattern-confirme-th4arbra]] — Field-wide headless-LLM pattern confirmed across 15 projects: 4 per-agent-CLI, 2
 - [[project_ebusy-lock-on-better-sqlite3-node-during-global-install]] — EBUSY Lock on better_sqlite3.node During Global Install
 - [[project_task-66-subtask-dependencies-and-next-gate]] — Task 66 Subtask Dependencies and Next Gate
 - [[project_auto-extract-reliability-pattern]] — Auto-Extract Reliability Pattern
+- [[project_linking-work-opportunistic-not-scheduled]] — Linking Work — Opportunistic Not Scheduled
 - [[project_layered-backend-architecture-routes-thin-tlkqfr7z]] — Layered backend architecture: routes (thin, orchestrate transport only), service
 - [[project_tdd-like-working-pattern-stated-once-at-tlkqmluy]] — TDD-like working pattern—stated once at start, never repeated; boundary test fir
 - [[project_design-goal-is-automatic-background-sign-tllh95bt]] — Design goal is automatic background signals that don't depend on human feedback
@@ -1882,6 +1922,7 @@ Facts: 2208
 - [[project_kiro-ide-1-0-52-is-available-for-windows-vk9wuzx6]] — Kiro IDE 1.0.52 is available for Windows download (user discovered on download p
 - [[project_mcp-logs-show-cmk-connected-successfully-vkkkk7b6]] — MCP logs show cmk connected successfully (925ms, hasTools:true) at session start
 - [[project_deferred-task-trigger-convention]] — Deferred Task Trigger Convention
+- [[project_aged-corpus-bugs-invisible-to-fresh-index-testing]] — Aged-Corpus Bugs Invisible to Fresh-Index Testing
 - [[project_claude-code-only-prompts-for-permissions-vlc9d4ya]] — Claude Code only prompts for permissions when something triggers it (when user s
 - [[project_v0-5-1-released-to-npm-and-github]] — v0.5.1 Released to npm and GitHub
 - [[project_hc-2-distill-freshness-fail-self-clears]] — HC-2 Distill Freshness FAIL Self-Clears
@@ -1905,6 +1946,7 @@ Facts: 2208
 - [[project_task-159-auto-updating-decision-journal]] — Task 159: Auto-Updating Decision Journal
 - [[project_task-245-diagnosis-deferred-until-reproducible]] — Task 245 Diagnosis Deferred Until Reproducible
 - [[project_kit-delete-guardrail-false-positive-on-commit-messages]] — Kit Delete-Guardrail False Positive on Commit Messages
+- [[project_task-250-piggyback-pattern-precedent]] — Task 250 — Piggyback Pattern Precedent
 - [[project_log-sink-injection-pattern-across-install-uninstall]] — Log Sink Injection Pattern Across Install/Uninstall
 - [[project_v0-4-4-release-staged-changelog-and-pack-vyy96vms]] — v0.4.4 release staged (CHANGELOG and package.json updated to 0.4.4; 2026-07-02);
 - [[project_tag-ready-criterion-core-features-pass-known-issues-cleanly]] — Tag-ready criterion: core features pass; known issues cleanly deferred
@@ -2226,6 +2268,7 @@ Facts: 2208
 - [[project_verification-gate-two-phase-approach]] — Verification Gate: Two-Phase Approach
 - [[project_commit-9d785d3-applied-two-minor-fixes-r-a4ncha2j]] — Commit 9d785d3 applied two minor fixes (recurrence-default consistency, per-call
 - [[project_backup-location-for-clean-slate-testing-a4qww5ez]] — Backup location for clean-slate testing: `C:\cut-gate-backups\user-tier_2026-07-
+- [[project_adr-0023-deferred-automatic-edge-derivation-accepted-2026-07]] — ADR-0023: Deferred Automatic Edge Derivation (Accepted 2026-07-19)
 - [[project_this-file-docs-process-cut-gate-md-is-th-a5w95qxs]] — This file (docs/process/cut-gate.md) is their manual live-test guide for release
 - [[project_kit-lacks-skill-fire-telemetry-for-measuring-recall-improvem]] — Kit lacks skill-fire telemetry for measuring recall improvements
 - [[project_memory-review-discipline-before-commit]] — Memory Review Discipline Before Commit
@@ -2325,9 +2368,9 @@ Facts: 2208
 - **ADR-0017** ← [[project_2026-07-01-arc-complete-output-inventory-and-at-risk-layer]], [[project_adr-0017-finalization-agenda]], [[project_adr-0017-ready-for-adoption-decision]], [[project_adr-provisional-decision-pattern]], [[project_automatic-oracle-free-quadrant-is-the-real-design-target]], [[project_claude-memory-kit-judge-as-the-per-host-adapter]], [[project_high-impact-signals-to-prioritize-for-implementation]], [[project_kit-design-methodology-current-state]], [[project_kit-dogfooding-the-arc-that-redefined-memory-capture-was-its]], [[project_memory-kit-loop-system-tasks-190-193]], [[project_memory-systems-failure-learning-survey-9-systems]], [[project_memory-verification-spans-session-boundaries]], [[project_research-scope-outcome-signals-in-memory-systems]], [[project_seven-novel-signal-types-for-memory-learning-27-system-surve]], [[project_signal-portfolio-for-learning-loop-in-claude-code-ide]], [[project_task-95-design-forks-settled-2026-07-18-d-352-f1-op-class-sp]], [[project_task-95-research-review-design-synthesis-status]], [[project_v0-4-4-and-v0-5-0-build-phases]], [[project_v0-5-3-learn-loop-phase-2-the-user-chose-queue-order-over-v0]], [[project_v0-5-3-roadmap-learn-loop-phase-2-confidence-gated-search-bl]] … and 5 more
 - **ADR-0018** ← [[project_architecture-decisions-via-adr-references]], [[project_health-log-system-architecture-ratified]], [[project_kiro-gate-v0-5-0-complete-all-3-sessions-pass-kit-works-end]], [[project_kiro-gate-v0-5-0-session-1-privacy-screen-all-core-surfaces]], [[project_memory-commits-screened-before-release]], [[project_memory-viewer-design-ephemeral-localhost-server]], [[project_self-healing-pattern-for-safe-operations]], [[project_task-248-reframed-the-user-s-design-call-2026-07-22-the-pre]], [[project_v0-4-4-release-gate-checks]]
 - **ADR-0019** ← [[project_resume-fix-l3-promote-timeout-wip-at-4e33935-then-v0-5-0-tag]], [[project_resume-task-148-build-paused-at-sessionend-wiring]]
-- **ADR-0020** ← [[feedback_when-an-automatic-path-fails-build-a-fallback-mechanic-that]], [[project_release-plan-v0-6-0-day-one-memory-v0-7-0-team-layer]], [[project_v0-5-1-autopilot-resume-point-after-task-206-checkpoint]]
+- **ADR-0020** ← [[feedback_when-an-automatic-path-fails-build-a-fallback-mechanic-that]], [[project_linking-work-opportunistic-not-scheduled]], [[project_release-plan-v0-6-0-day-one-memory-v0-7-0-team-layer]], [[project_v0-5-1-autopilot-resume-point-after-task-206-checkpoint]]
 - **ADR-0022** ← [[project_task-96-cmk-redact-purge-hard-merged-pr-295]], [[project_v0-5-5-published-2026-07-18-lh8ppl-core-memory-kit-0-5-5-on]]
-- **ADR-0023** ← [[project_graph-database-rejected-empirical-basis-and-defer-gate]], [[project_graph-visualization-feedback-edge-density-is-the-limiting-fa]], [[project_multi-step-research-ingestion-integration-workflow]], [[project_task-232-rebuild-edge-table-from-markdown]]
+- **ADR-0023** ← [[project_adr-0023-deferred-automatic-edge-derivation-accepted-2026-07]], [[project_graph-database-rejected-empirical-basis-and-defer-gate]], [[project_graph-visualization-feedback-edge-density-is-the-limiting-fa]], [[project_multi-step-research-ingestion-integration-workflow]], [[project_task-232-rebuild-edge-table-from-markdown]]
 - **D-1** ← [[project_decision-journal-view-gap-now-task-147]], [[project_kit-s-decision-log-manual-maintenance-pattern]], [[project_three-archive-splits-at-v0-5-release-boundary]]
 - **D-105** ← [[project_daily-distill-starvation-cron-killed-at-23-00-both-safety-ne]], [[project_embedder-ladder-policy]], [[project_sessionstart-lazy-fallback-shadowed-by-cascade-starvation]], [[reference_memweave-reference-patterns]]
 - **D-108** ← [[feedback_use-mcp-mk-remember-not-bash-cli]], [[project_cut-gate-v050-scaffold-gitignore-transcript-leak]], [[project_cut-gate-v050-transcript-privacy-is-task-148-trigger-fired]], [[project_public-repo-memory-policy]]
@@ -2404,7 +2447,7 @@ Facts: 2208
 - **D-292** ← [[project_confirmed-kiro-bug-user-turn-never-captured-auto-extract-can]], [[project_d-292-resolved-all-three-agent-gates-block-the-v0-5-0-tag-co]], [[project_kiro-gate-contaminated-by-running-cli-checks-in-a-kiro-open]], [[project_kiro-gate-v0-5-0-complete-all-3-sessions-pass-kit-works-end]], [[project_kiro-gate-v0-5-0-session-1-privacy-screen-all-core-surfaces]], [[project_kiro-gate-v0-5-0-verdict-pass-the-kit-works-on-kiro]], [[project_kiro-ide-v1-user-prompt-env-var-broken-read-from-messages-js]], [[project_resume-v0-5-0-tag-blocked-only-on-the-cursor-gate-everything]]
 - **D-293** ← [[project_d-293-with-semantic-on-large-corpora-cau-e6txlfhn]], [[project_d-293-workaround-avoid-with-semantic-on-dev-repo-large-corpu]], [[project_gate-testing-isolated-throwaway-folders]], [[project_resume-v0-5-0-tag-blocked-only-on-the-cursor-gate-everything]], [[project_task-256-design-constraints-and-incorporated-rules]]
 - **D-294** ← [[project_l3-promote-20s-judge-timeout-starves-the-committed-transcrip]], [[project_resume-task-148-build-paused-at-sessionend-wiring]]
-- **D-298** ← [[project_kit-s-own-loops-are-real-detection-targets]], [[project_octopoda-loop-detection-code-verified-findings]], [[project_v0-5-1-tasks-filed-for-distill-and-principle]]
+- **D-298** ← [[project_kit-s-own-loops-are-real-detection-targets]], [[project_linking-work-opportunistic-not-scheduled]], [[project_octopoda-loop-detection-code-verified-findings]], [[project_v0-5-1-tasks-filed-for-distill-and-principle]], [[project_windows-task-scheduler-settings-prevent-opportunistic-cron-e]]
 - **D-300** ← [[project_l3-promote-20s-judge-timeout-starves-the-committed-transcrip]], [[project_resume-fix-l3-promote-timeout-wip-at-4e33935-then-v0-5-0-tag]], [[project_resume-v0-5-0-tag-blocked-only-on-the-cursor-gate-everything]], [[project_v0-5-0-release-feature-complete-l3-promotion-gate-pending]]
 - **D-301** ← [[project_resume-fix-l3-promote-timeout-wip-at-4e33935-then-v0-5-0-tag]], [[project_resume-v0-5-0-tag-blocked-only-on-the-cursor-gate-everything]]
 - **D-302** ← [[project_claude-memory-kit-dogfooding-setup-and-conflict-surface]], [[project_d-303-fixed-kiro-auto-extract-user-prompt-empty-recovered-fr]], [[project_npm-cleanup-warning-with-d-302-dll-lock-4hurzjlf]], [[project_task-205-preflight-fires-on-wrong-trigger-design-flaw]], [[project_windows-dll-locking-during-cmk-reinstall]]
@@ -2445,7 +2488,7 @@ Facts: 2208
 - **Task-134** ← [[project_backlog-for-v0-3-x-and-v0-4]], [[project_v0-3-2-release-scope-expanded]], [[project_v0-3-2-scope-correction-dedup]], [[project_validator-pattern-structural-guards-in-test-suite-task-128-r]]
 - **Task-140** ← [[project_task-140-has-byte-identical-output-hard-constraint]], [[project_v0-3-0-released-with-green-quality-gate]]
 - **Task-141** ← [[project_npm-v12-install-scripts-breaking-change-july-2026-deadline]], [[project_squad-sweep-complete-seven-tasks-slotted-141-147]], [[project_v0-3-0-published-2026-06-11-npm-github-r-duzyece4]]
-- **Task-143** ← [[project_async-ifying-a-cli-action-races-its-synchronous-in-process-t]], [[project_handler-test-coverage-gap-error-exit-branches]], [[project_v0-3-1-release-final-workflow]]
+- **Task-143** ← [[project_async-ifying-a-cli-action-races-its-synchronous-in-process-t]], [[project_handler-test-coverage-gap-error-exit-branches]], [[project_similarity-detection-infrastructure-tasks-25-143]], [[project_v0-3-1-release-final-workflow]]
 - **Task-146** ← [[project_concurrency-pattern-partition-by-writer-tasks-146-50-148]], [[project_concurrent-write-race-task-146-severity-tied-to-agent-multip]], [[project_kit-skills-are-modular-thin-orchestrators-over-a-deep-cmk-su]], [[project_release-laning-and-task-dependencies-v0-4-4-v0-5]], [[project_squad-sweep-complete-seven-tasks-slotted-141-147]], [[project_task-146-concurrent-swarm-support-testing]]
 - **Task-147** ← [[project_13-stuck-tasks-categorization-and-supersession-map]], [[project_decision-journal-view-gap-now-task-147]], [[project_decisions-md-feature-using-standing-journal-design-pattern]], [[project_decisions-md-is-append-only-permanent-journal-not-regenerate]], [[project_decisions-md-is-write-only-for-ai-recall-not-in-any-recall-d]], [[project_kit-produces-facts-not-views-the-decisions-md-gap]], [[project_resume-v0-3-2-cut-gate-in-progress]], [[project_squad-sweep-complete-seven-tasks-slotted-141-147]], [[project_task-147-design-upgraded-the-kit-gets-a-standing-committed-c]], [[project_v0-3-2-published-to-npm-with-provenance]], [[project_v0-3-2-release-scope-expanded]], [[project_v0-3-2-scope-correction-dedup]]
 - **Task-148** ← [[project_current-gate-artifact-v0-5-0-with-task-148-and-sonarcloud-fi]], [[project_cut-gate-v050-transcript-privacy-is-task-148-trigger-fired]], [[project_d-292-resolved-all-three-agent-gates-block-the-v0-5-0-tag-co]], [[project_dogfood-proof-fact-path-needs-the-privacy-screen-too]], [[project_l3-promote-20s-judge-timeout-starves-the-committed-transcrip]], [[project_long-jobs-incremental-resumable-from-artifacts-never-all-or]], [[project_memory-auto-injection-on-session-start]], [[project_misleading-embedder-unavailable-note-fires-on-keyword-only-s]], [[project_multi-pass-feature-workflow-for-complex-work]], [[project_no-prior-art-llm-judged-sensitivity-routing-between-tiers]], [[project_prior-research-outputs-d-218-and-d-227]], [[project_resume-task-148-build-paused-at-sessionend-wiring]], [[project_resume-v0-5-0-tag-blocked-only-on-the-cursor-gate-everything]], [[project_resume-v031-cutgate-near-complete]], [[project_task-148-shipped-privacy-screen-feature-c7vazt7k]], [[project_task-148-v050-scope-transcript-path-not-just-fact-classifier]], [[project_uncommitted-change-in-docs-process-cut-gate-md]], [[project_v0-5-0-release-feature-complete-l3-promotion-gate-pending]]
@@ -2523,14 +2566,17 @@ Facts: 2208
 - **Task-247** ← [[project_glob-fix-enables-archive-anchor-supply-from-day-one]], [[project_v0-6-2-release-approved-before-auto-recovery]]
 - **Task-248** ← [[project_bom-d-fact-files-are-invisible-to-scanning]], [[project_doctor-as-a-skill-design-2026-07-22-discussion-prior-art-ver]], [[project_doctor-health-nudge-corrected-design-2026-07-22-supersedes-t]], [[project_failure-driven-whisper-skill-architecture-with-required-amen]], [[project_orphaned-memory-tier-bug-246-and-recovery-strategy]], [[project_p-res031cg-malformed-file-recovery-plan]], [[project_post-fix-integration-workflow]], [[project_rejects-doctor-based-detection-for-task-mubq32a9]], [[project_task-248-reframed-the-user-s-design-call-2026-07-22-the-pre]], [[project_v0-6-2-release-approved-before-auto-recovery]], [[project_v0-6-2-release-staging-task-248-timing-decision]]
 - **Task-249** ← [[project_fix-round-dispatched-with-nine-findings-xqcmxu6r]], [[project_glob-fix-enables-archive-anchor-supply-from-day-one]]
-- **Task-250** ← [[project_cmk-view-integrates-with-core-memory-subsystems]], [[project_failure-driven-whisper-skill-architecture-with-required-amen]], [[project_kit-missing-tool-call-log-for-full-loop-detection-coverage]], [[project_loop-detection-research-feeds-task-250-and-task-212]], [[project_octopoda-loop-detection-code-verified-findings]], [[project_q1-refined-auto-fix-vs-whisper-boundary-cmk-doctor]], [[project_task-250-failure-driven-nudge-implementation]], [[project_task-258-kept-separate-from-task-250-approved]], [[project_v0-6-4-release-cmk-view-health-signals-live]], [[reference_octopoda-os-loop-detection-and-observability-for-ai-agents]]
+- **Task-25** ← [[project_similarity-detection-infrastructure-tasks-25-143]], [[project_tasks-25-and-143-already-built-similarit-r6vjlyay]]
+- **Task-250** ← [[project_cmk-view-integrates-with-core-memory-subsystems]], [[project_d-298-nightly-cron-failure-mode]], [[project_failure-driven-whisper-skill-architecture-with-required-amen]], [[project_kit-missing-tool-call-log-for-full-loop-detection-coverage]], [[project_loop-detection-research-feeds-task-250-and-task-212]], [[project_octopoda-loop-detection-code-verified-findings]], [[project_q1-refined-auto-fix-vs-whisper-boundary-cmk-doctor]], [[project_task-250-failure-driven-nudge-implementation]], [[project_task-258-kept-separate-from-task-250-approved]], [[project_v0-6-4-release-cmk-view-health-signals-live]], [[reference_octopoda-os-loop-detection-and-observability-for-ai-agents]]
 - **Task-252** ← [[project_task-252-maskpii-completed-five-sonar-smells-fixed]], [[project_task-252-review-completed-six-bugs-fixed-via-multi-round-fix]]
 - **Task-254** ← [[project_fact-file-write-constraint-forward-only-no-mass-rewrites]], [[project_task-256-design-constraints-and-incorporated-rules]], [[project_two-phase-viewer-rollout-obsidian-v0-6-3-kit-viewer-v0-6-4]], [[project_ui-viewer-design-awaits-v0-4-scope-decision]]
 - **Task-255** ← [[project_post-fix-integration-workflow]], [[project_prior-art-research-discipline-and-filing]], [[project_task-255-design-grill-questions-queued]], [[project_task-255-review-found-1-blocking-3-impor-a6nahhzh]], [[project_task-255-viewer-design-grill]], [[project_two-phase-viewer-rollout-obsidian-v0-6-3-kit-viewer-v0-6-4]], [[project_v0-6-4-release-cmk-view-health-signals-live]]
 - **Task-256** ← [[project_post-fix-integration-workflow]], [[project_task-255-viewer-design-grill]], [[project_task-256-design-constraints-and-incorporated-rules]], [[project_validation-by-independent-test-reproduction]]
 - **Task-257** ← [[project_brainapi2-code-dive-assessment-and-findings]], [[project_d-388-project-discipline-document-unreachable-code]], [[project_task-257-bom-blindness-is-complete-root-e5haw2f6]], [[project_v0-6-3-release-plan-task-queue]]
 - **Task-258** ← [[project_health-log-system-architecture-ratified]], [[project_task-258-kept-separate-from-task-250-approved]], [[project_v0-6-4-release-cmk-view-health-signals-live]], [[project_v0-6-4-release-workflow-and-task-ownership]]
-- **Task-260** ← [[project_memory-fact-validation-task-reference-exemption]], [[project_root-cause-of-visual-plainness]], [[project_versioning-policy-d-24-differentiators-per-release-level]], [[project_viewer-page-visual-design-constraints]], [[project_viewer-visual-diagnosis-six-design-deficits]]
+- **Task-259** ← [[project_design-pass-planned-for-cmk-v0-6-6-ui-polish]], [[project_task-259-live-refresh-via-sse-should-shi-faljvhya]]
+- **Task-260** ← [[project_memory-fact-validation-task-reference-exemption]], [[project_root-cause-of-visual-plainness]], [[project_task-260-visual-pass-completed-with-all-tetwufps]], [[project_versioning-policy-d-24-differentiators-per-release-level]], [[project_viewer-page-visual-design-constraints]], [[project_viewer-visual-diagnosis-six-design-deficits]]
+- **Task-261** ← [[project_adr-0023-deferred-automatic-edge-derivation-accepted-2026-07]], [[project_embedding-index-corruption-discovered]], [[project_link-density-disparity-by-fact-type-in-core-memory-kit]], [[project_similarity-detection-infrastructure-tasks-25-143]], [[project_user-approved-filing-task-261-and-procee-e96m7gp9]]
 - **Task-50** ← [[project_architectural-thesis-session-runtime-learning-judge]], [[project_claude-memory-kit-judge-as-the-per-host-adapter]], [[project_concurrent-write-race-task-146-severity-tied-to-agent-multip]], [[project_correction-kiro-capture-prompt-wiring-is-present-not-missing]], [[project_kiro-transcript-format-resolved-verified-on-a-real-kiro-inst]], [[project_open-knowledge-format-okf-design-validation-and-interchange]], [[project_related-projects-mimir-memex-mcp-only-memory-integrations]], [[project_section-5-1-binding-rule-convergence-verification]], [[project_task-50-adapter-architecture-do-not-build-a-uniform-installe]], [[project_task-50-cross-agent-seam-target-kiro-cli-agent-hooks-agentsp]], [[project_task-50-highest-unverified-risk-kiro-transcript-format-is-un]], [[project_task-50-research-revisit-gate-and-multi-agent-pattern]], [[project_three-borrowed-ideas-laned-to-tasks-versions]], [[project_v0-4-x-versioning-roadmap]], [[project_v0-5-2-release-scope-and-workflow]]
 - **Task-55** ← [[project_2026-07-01-arc-complete-output-inventory-and-at-risk-layer]], [[project_four-flavors-of-memory-improvement-systems]], [[project_memory-learn-loop-as-converged-system]], [[project_pai-personal-ai-infrastructure-memory-architecture-convergen]], [[project_task-55-enrichment-relationship-memory-learn-phase]]
 - **Task-65** ← [[project_everos-comparison-same-thesis-opposite-architecture-not-bett]], [[project_post-retrieval-filtering-query-expansion-hyde]], [[reference_memweave-reference-patterns]]
@@ -2545,3 +2591,4 @@ Facts: 2208
 - **Task-95** ← [[project_decisions-md-is-append-only-permanent-journal-not-regenerate]], [[project_doc-archiving-task-recommendation-post-task-246]], [[project_four-flavors-of-memory-improvement-systems]], [[project_letta-precedent-evidence-for-tasks-149-95]], [[project_memory-learn-loop-as-converged-system]], [[project_memory-loop-vision-continuous-autonomous-memory-improvement]], [[project_memory-tier-at-1-949-facts-index-md-capacity]], [[project_release-laning-and-task-dependencies-v0-4-4-v0-5]], [[project_release-roadmap-v0-6-1-v0-7-0-and-task-95-timing-logic]], [[project_research-verification-workflow-parallel-agents-batch-integra]], [[project_session-state-2026-07-18-pre-compact-checkpoint-v0-5-5-publi]], [[project_session-state-at-pause-2026-07-20-pre-compact-v0-6-0-shipped]], [[project_task-210-completion-autopilot-chain]], [[project_task-95-design-forks-settled-2026-07-18-d-352-f1-op-class-sp]], [[project_task-95-dream-re-curation-path-settled-2026-07-17-ship-v0-5]], [[project_task-95-ready-21-design-validated-against-full-corpus]], [[project_user-submitted-first-research-paper-for-jbtvz9jz]], [[project_v0-5-5-published-2026-07-18-lh8ppl-core-memory-kit-0-5-5-on]], [[project_v0-7-0-assignment-fork-at-v0-6-0-cut]], [[reference_correction-to-the-ecc-study-ecc-does-not-ship-a-re-curation]] … and 1 more
 - **Task-96** ← [[project_release-laning-and-task-dependencies-v0-4-4-v0-5]], [[project_task-completion-workflow-code-test-doc-review-live-test-merg]], [[project_task-filing-convention-with-metadata]]
 - **Task-97** ← [[project_memory-trust-scoring-event-driven-instead-of-server-side]], [[project_resume-point-task-151-4-move-2-demote-not-evict]]
+- **Task-99** ← [[project_adr-0023-deferred-automatic-edge-derivation-accepted-2026-07]], [[project_memory-evaluation-metrics-outcome-vs-retrieval-level]]
