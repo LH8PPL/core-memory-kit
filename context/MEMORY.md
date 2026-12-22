@@ -8,18 +8,18 @@
 
 <!-- Current work in progress. Drop bullets as work resolves. -->
 
-- (P-UKKMK2XF) Dry-run fix verified: `mkdirSync`/`writeFile` are fully behind `if (!dryRun)`; the linux + darwin dry-run legs never had the bug (checked — they return before any write). Real-filesystem state door is pinned, not just the injected seam.
-  <!-- source: review-promote, source_line: 1, sha1: 5e457bfb414df67205905aaadbb5020038c9a0e54eaba8b22e5ab03353d1f2f1, write: user-explicit, trust: high, at: 2026-08-10T20:41:42Z -->
-- (P-a7X2VNJN) Windows temp-dir teardown causes local EPERM in cli-install.test.js; ubuntu CI passes, confirming no regression
-  <!-- source: review-promote, source_line: 1, sha1: 907305fd96cb7991fcc928260cfc0236d7ec56a3bb8d71788574307cb875bdb4, write: user-explicit, trust: high, at: 2026-08-10T20:41:59Z -->
-- (P-SETV7N3V) Per D-378, green workflow ≠ green commit; Sonar posts gate as check-run; waiting for Sonar/Coverage to pass
-  <!-- source: review-promote, source_line: 1, sha1: 67f868f08d79c7ca525df7b80ceb5065bda948c11511d0d8da7c215ffa177927, write: user-explicit, trust: high, at: 2026-08-10T20:42:14Z -->
-- (P-F2YB59a9) D-number ledger explicitly tracked in todos; claims resolved serially at merge points
-  <!-- source: review-promote, source_line: 1, sha1: f3cfa8e6555de083c917950d8a7bcd895b86b50a446d09660dedfa5fe2e8f6a6, write: user-explicit, trust: high, at: 2026-08-10T20:42:14Z -->
-- (P-ASU3N6A9) User wants full autopilot through release close; no mid-sequence prompts until final tag
-  <!-- source: auto-extract-session, source_line: 1, sha1: 089ffa980f888af6c381bc5e9a651c774a730a592df24ca0270c43803652ecd4, write: auto-extract, trust: high, at: 2026-08-13T11:02:09Z -->
-- (P-GLUEBADK) User retains tag command as final manual step (not automated)
-  <!-- source: auto-extract-session, source_line: 1, sha1: a0fde7e786997f3b340ee84437ea058f4b411c58a53da4637ce722f5707e3ed2, write: auto-extract, trust: high, at: 2026-08-13T11:02:09Z -->
+- (P-N994N9UG) Repo research clones cached at C:\tmp\research-clones\; available for reuse across sessions.
+  <!-- source: review-promote, source_line: 1, sha1: ff683ed20a9750e8c5a6e33e2b6e1efb9512a1c23bd4aa96b424a03e1c8011d5, write: user-explicit, trust: high, at: 2026-08-15T20:00:15Z -->
+- (P-BMN4B5R2) Corrections committed to b1066edd with research-note addenda for 5 major sweeps (AutoRAG, LongMemEval, Repowise, RepoSwarm); design tasks 282–287 inline-tagged with deterministic-efficacy classifications and sweep-derived inputs
+  <!-- source: review-promote, source_line: 1, sha1: 6d5dfcaefb37de254293d7157a9c69d556b0dd8968aa46a3c0738289349dfa07, write: user-explicit, trust: high, at: 2026-08-15T20:00:17Z -->
+- (P-DNWAZNMP) Validator suite spans 6 doc families, backlog triggers, name confinement; all passed pre-push
+  <!-- source: review-promote, source_line: 1, sha1: 59191ff3c693b4b524186ab4780efb1a53feb11de8c8514542a7f78a183670e4, write: user-explicit, trust: high, at: 2026-08-15T20:00:23Z -->
+- (P-KX5FP3U2) Project maintains "dogfood memory tier" for internal findings — flushed as part of correction batching workflow
+  <!-- source: review-promote, source_line: 1, sha1: c6c56891811a1a2fb4db1e4c53a20f5d3189b2034484823d57a5b67f72ee6b77, write: user-explicit, trust: high, at: 2026-08-15T20:00:24Z -->
+- (P-VVF9UCFP) Mock-embedder pitfall identified in Repowise codepath: 8-dim mock vectors fused at full weight with real embeddings → ~40% noise in top-5 discovery; verify-fusion check folded into Task 286 scope
+  <!-- source: review-promote, source_line: 1, sha1: 443215ca29e3ca2881b87e2425e200b055939eff1a6f1e186bd84f29f7da0a5f, write: user-explicit, trust: high, at: 2026-08-15T20:00:33Z -->
+- (P-CLR9NYW6) MCP server is stdio-only
+  <!-- source: review-promote, source_line: 1, sha1: fa684ac75cc436f4cfdd5335d2f1cad1b14b52fcebd6ae9153b88175549dab07, write: user-explicit, trust: high, at: 2026-08-15T20:00:37Z -->
 
 ## Environment Notes
 

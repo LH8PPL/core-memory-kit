@@ -1,4 +1,7 @@
 ---
+deleted_at: 2026-09-27T06:16:08Z
+deleted_reason: 'expired: declared expires_at 2026-09-07 passed (swept at 2026-09-27T06:16:08Z)'
+deleted_by: expiry-sweep
 id: P-7LXF3U3Q
 aliases: [P-7LXF3U3Q]
 type: project

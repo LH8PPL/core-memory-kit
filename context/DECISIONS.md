@@ -16934,6 +16934,7 @@ _(retracted 2026-07-22)_
 <!-- decision:P-7LXF3U3Q -->
 
 ## D-366 Verification: Session File Unboundedness Risk
+_(retracted 2026-12-22)_
 
 **When:** 2026-08-07 · **Fact:** `P-7LXF3U3Q`
 **Why:** Comparable codebase had unbounded accumulation; cmk may have same risk.
@@ -17461,3 +17462,141 @@ _(retracted 2026-07-22)_
 
 **When:** 2026-08-15 · **Fact:** `P-AMDQ3MC6`
 **Why:** Clarifies Task 285 scope and the novel measurement story; lifecycle-aware metrics differentiate our eval from prior work.
+
+<!-- decision:P-TYRDQW6L -->
+
+## Dogfood Memory Tier and Test Flushing Pattern
+
+**When:** 2026-08-15 · **Fact:** `P-TYRDQW6L`
+**Why:** Tests the project's own memory/consolidation tools in realistic conditions (multi-agent findings, decay, consolidation); catches design pitfalls early
+
+<!-- decision:P-QR3MEZF5 -->
+
+## Mock-Embedder Fusion Pitfall and Mitigation
+
+**When:** 2026-08-15 · **Fact:** `P-QR3MEZF5`
+**Why:** Silent degradation; mock is used for testing and should fail loudly if merged with real embeddings, not degrade silently
+
+<!-- decision:P-XND3PSQU -->
+
+## Multi-Commit Bundling Workflow for Research Synthesis
+
+**When:** 2026-08-15 · **Fact:** `P-XND3PSQU`
+**Why:** Preserves traceability from findings → design task → code artifact while batching related corrections; allows rollback or reference by commit hash
+
+<!-- decision:P-GAR3BY4G -->
+
+## Workflow Changes Require Manual Approval
+
+**When:** 2026-08-15 · **Fact:** `P-GAR3BY4G`
+**Why:** Workflow changes can affect build gates, security scanning, and deployment behavior. They require human judgment even when technically correct.
+
+<!-- decision:P-UKKMK2XF -->
+
+## Dry-run fix verified: `mkdirSync`/`writeFile` are fully behind `if (!dryRun)`; t
+
+**When:** 2026-08-10 · **Fact:** `P-UKKMK2XF`
+
+<!-- decision:P-a7X2VNJN -->
+
+## Windows temp-dir teardown causes local EPERM in cli-install.test.js; ubuntu CI p
+
+**When:** 2026-08-10 · **Fact:** `P-a7X2VNJN`
+
+<!-- decision:P-F2YB59a9 -->
+
+## D-number ledger explicitly tracked in todos; claims resolved serially at merge p
+
+**When:** 2026-08-10 · **Fact:** `P-F2YB59a9`
+
+<!-- decision:P-SETV7N3V -->
+
+## Per D-378, green workflow ≠ green commit; Sonar posts gate as check-run; waiting
+
+**When:** 2026-08-10 · **Fact:** `P-SETV7N3V`
+
+<!-- decision:P-GLUEBADK -->
+
+## User retains tag command as final manual step (not automated)
+
+**When:** 2026-08-13 · **Fact:** `P-GLUEBADK`
+
+<!-- decision:P-ASU3N6A9 -->
+
+## User wants full autopilot through release close; no mid-sequence prompts until f
+
+**When:** 2026-08-13 · **Fact:** `P-ASU3N6A9`
+
+<!-- decision:P-3WHFUZ6Y -->
+
+## Code Review Discipline for core-memory-kit
+
+**When:** 2026-08-15 · **Fact:** `P-3WHFUZ6Y`
+**Why:** Prior external reviews produced false positives; project prioritizes verified findings over high finding volume.
+
+<!-- decision:P-PA79PBKA -->
+
+## core-memory-kit Security Model
+
+**When:** 2026-08-15 · **Fact:** `P-PA79PBKA`
+**Why:** core-memory-kit is public; untrusted input from both external users and potentially malicious upstream.
+
+<!-- decision:P-aaANNRS9 -->
+
+## Deliberate Design Decisions in core-memory-kit
+
+**When:** 2026-08-15 · **Fact:** `P-aaANNRS9`
+**Why:** These design choices prioritize data integrity and user control over convenience.
+
+<!-- decision:P-2YBELCMC -->
+
+## High-Risk Code Surface in v0.6.6
+
+**When:** 2026-08-15 · **Fact:** `P-2YBELCMC`
+**Why:** Freshest code in v0.6.6; historically highest bug density in these areas.
+
+<!-- decision:P-UJSUa2TV -->
+
+## Known Bug Classes in core-memory-kit
+
+**When:** 2026-08-15 · **Fact:** `P-UJSUa2TV`
+**Why:** These patterns have been observed repeatedly in prior reviews and represent highest-risk areas.
+
+<!-- decision:P-Q52Ca3JF -->
+
+## Test Environment Configuration
+
+**When:** 2026-08-15 · **Fact:** `P-Q52Ca3JF`
+**Why:** External reviewers and CI may lack Anthropic credentials.
+
+<!-- decision:P-7W5BBAVA -->
+
+## Documentation Brevity Validation with 25-Word Cap
+
+**When:** 2026-08-15 · **Fact:** `P-7W5BBAVA`
+**Why:** Keeps documentation concise and readable; prevents sprawl
+
+<!-- decision:P-KLE69TTG -->
+
+## Documentation Updates Synchronized with Feature PRs
+
+**When:** 2026-08-15 · **Fact:** `P-KLE69TTG`
+**Why:** Prevents documentation drift and ensures docs always reflect current feature set
+
+<!-- decision:P-GSWGS2HE -->
+
+## atomic/kenforthewin—personal knowledge base in Rust (1,103 commits/8.5 mo, 147 r
+
+**When:** 2026-08-15 · **Fact:** `P-GSWGS2HE`
+
+<!-- decision:P-QB6aJ7RE -->
+
+## atomic claims agent-memory positioning but lacks auto-capture, memory lifecycle
+
+**When:** 2026-08-15 · **Fact:** `P-QB6aJ7RE`
+
+<!-- decision:P-3HaHQBAP -->
+
+## Strategic opportunity—atomic announced LongMemEval as memory benchmark but shipp
+
+**When:** 2026-08-15 · **Fact:** `P-3HaHQBAP`

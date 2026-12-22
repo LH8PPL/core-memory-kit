@@ -4,7 +4,7 @@
 <!-- Browse this folder as an Obsidian vault. Each [[link]] opens a fact file. -->
 <!-- How to open + the read-vs-write rule: docs/OBSIDIAN.md -->
 
-Facts: 2328
+Facts: 2348
 
 ## feedback
 
@@ -185,6 +185,7 @@ Facts: 2328
   - related: [[project_tag-and-publish-v0-3-5-release]], [[project_v0-3-5-verified-all-9-health-checks-pass-2yp75jaj]], [[project_v0-5-1-release-ready-to-tag-and-publish]]
 - [[project_kiro-cli-agent-configuration-and-debugging-techniques]] — kiro-cli Agent Configuration and Debugging Techniques
   - related: [[project_d-198-fix-agentspawn-hook-now-fires]], [[project_kiro-cli-agent-configuration-and-verification]], [[project_kiro-cli-rejects-bom-in-agent-config-ps-convertto-json-adds]]
+- [[project_high-risk-code-surface-in-v0-6-6]] — High-Risk Code Surface in v0.6.6
 - [[project_cursor-adapter-lifecycle-hooks-for-deterministic-memory-inte]] — Cursor Adapter Lifecycle Hooks for Deterministic Memory Integration
   - related: [[project_cursor-memory-feature-removed-in-v2-1-x-design-impact]], [[project_files-first-context-discovery-in-repo-versionable-memory]], [[project_related-projects-mimir-memex-mcp-only-memory-integrations]]
 - [[project_v0-3-5-verified-all-9-health-checks-pass-2yp75jaj]] — v0.3.5 verified: all 9 health checks pass; compress fix proven (recent.md 4h fre
@@ -258,6 +259,7 @@ Facts: 2328
   - related: [[project_backup-strategy-for-kiro-gate-testing]], [[project_gate-testing-isolated-throwaway-folders]], [[project_reset-procedure-for-gate-testing-clean-slate-mode]]
 - [[project_readme-changelog-update-timing]] — README/CHANGELOG Update Timing
   - related: [[project_clean-pre-existing-table-lint-warnings-by-default]], [[project_doc-update-release-boundary-rule]], [[project_silent-auto-drain-optional-warmth-design-pattern]]
+- [[project_strategic-opportunity-atomic-announced-l-3hahqbap]] — Strategic opportunity—atomic announced LongMemEval as memory benchmark but shipp
 - [[project_claude-memory-kit-github-about-configuration-user-tier-initi]] — Claude-memory-kit: GitHub About Configuration & User Tier Initialization
   - related: [[project_github-about-topics-require-manual-paste]], [[project_github-repository-seo-optimization-topics-about]], [[project_live-test-workflow-for-kiro-cli-project-fix]]
 - [[project_local-wiki-source-prioritization-tiers]] — local-wiki Source Prioritization Tiers
@@ -298,6 +300,7 @@ Facts: 2328
 - [[project_ebusy-during-cmk-upgrade-stale-process-diagnosis]] — EBUSY During cmk Upgrade — Stale Process Diagnosis
   - related: [[project_close-claude-code-before-global-cmk-install-to-avoid-ebusy]], [[project_repack-requires-cmk-mcp-process-cleanup]], [[project_windows-dll-lock-blocks-npm-reinstall]]
 - [[project_adr-0017-ready-for-adoption-decision]] — ADR-0017 Ready for Adoption Decision
+- [[project_code-review-discipline-for-core-memory-kit]] — Code Review Discipline for core-memory-kit
 - [[project_codeql-prototype-pollution-guard-recognition]] — CodeQL Prototype-Pollution Guard Recognition
   - related: [[project_codeql-alert-29-fix-in-loop-guard-requirement]]
 - [[project_kiro-cli-agent-config-goes-to-aws-amazonq-cli-agents-amazon]] — Kiro CLI agent-config goes to ~/.aws/amazonq/cli-agents/ (Amazon Q's real locati
@@ -755,8 +758,6 @@ Facts: 2328
 - [[project_memory-kit-validation-gates-d1-w4-dj4-live-gate]] — Memory Kit Validation Gates (D1–W4 + DJ4 Live Gate)
   - related: [[project_dj4-live-test-prerequisites]], [[project_session-2-validation-gates-cut-gate15]], [[project_three-session-release-validation-methodology]]
 - [[project_prefers-comprehensive-full-end-to-end-te-7l3ftz3y]] — Prefers comprehensive, full end-to-end test coverage. Concerned that changes shi
-- [[project_d-366-verification-session-file-unboundedness-risk]] — D-366 Verification: Session File Unboundedness Risk
-  - related: [[project_mcp-server-may-retain-stale-code-in-memory-after-package-upd]]
 - [[project_health-log-system-architecture-ratified]] — Health-Log System Architecture (Ratified)
   - related: [[project_health-state-tracking-via-append-only-event-log]], [[project_q1-refined-auto-fix-vs-whisper-boundary-cmk-doctor]], [[project_wave-1-instrumentation-scope]]
 - [[project_user-reviews-multiple-adjacent-competing-7mxbhawu]] — User reviews multiple adjacent/competing projects to extract design patterns and
@@ -810,6 +811,7 @@ Facts: 2328
   - related: [[project_task-236-enumeration-anti-pattern-prior-art-finding]]
 - [[project_release-handoff-pr-creation-vs-merge]] — Release Handoff: PR Creation vs. Merge
   - related: [[project_feature-branch-reviewer-merge-hold-workflow]], [[project_release-trigger-tag-push-publishes]], [[project_v0-5-1-release-pr-282-must-merge-before-tag]]
+- [[project_documentation-brevity-validation-with-25-word-cap]] — Documentation Brevity Validation with 25-Word Cap
 - [[project_task-255-design-grill-questions-queued]] — Task 255 design grill questions queued
   - related: [[project_cmk-view-integrates-with-core-memory-subsystems]], [[project_task-255-viewer-design-grill]], [[project_two-phase-viewer-rollout-obsidian-v0-6-3-kit-viewer-v0-6-4]]
 - [[project_ci-watch-rule-specify-ci-yml-by-name]] — CI Watch Rule: Specify ci.yml by Name
@@ -1067,6 +1069,7 @@ Facts: 2328
   - related: [[project_scratchpad-provenance-format-resolved-keep-inline]], `real-markdownlint-output-on-memory-MD007-not-MD013`
 - [[project_cmk-view-purpose-and-headline-use-cases]] — cmk view purpose and headline use cases
   - related: [[project_cmk-view-integrates-with-core-memory-subsystems]], [[project_doctor-is-reactive-only-memory-write-search-are-automatic]], [[project_q3-wave-1-viewer-five-views-locked]]
+- [[project_user-wants-full-autopilot-through-releas-asu3n6a9]] — User wants full autopilot through release close; no mid-sequence prompts until f
 - [[project_design-assets-in-assets-directory]] — Design Assets in assets/ Directory
   - related: [[project_design-system-color-palette]], [[project_github-social-preview-upload-manual-web-ui-only]]
 - [[project_claude-memory-kit-core-patent-novelty-research-queries]] — Claude-Memory-Kit: Core Patent Novelty Research Queries
@@ -1668,6 +1671,7 @@ Facts: 2328
 - [[project_fq1-test-coverage-gap-the-cut-gate-probe-f29tvcrt]] — FQ1 test coverage gap — the cut-gate probe is CLI-only, not MCP tool (the actual
 - [[project_gate-folder-testing-methodology]] — Gate-Folder Testing Methodology
   - related: [[project_gate-testing-isolated-throwaway-folders]], [[project_live-test-workflow-for-kiro-cli-project-fix]], [[project_test-gate-folders-use-numbered-sequence]]
+- [[project_d-number-ledger-explicitly-tracked-in-to-f2yb59a9]] — D-number ledger explicitly tracked in todos; claims resolved serially at merge p
 - [[project_daily-not-weekly-scanning-decided-becaus-f4alx9js]] — Daily (not weekly) scanning decided because real data shows 2 advisories per 24h
   - related: [[project_daily-supply-chain-scanning-cadence]]
 - [[project_decision-the-user-2026-06-21-the-kiro-rework-wires-both-ide]] — Decision (the user, 2026-06-21): the Kiro rework wires BOTH IDE + CLI hook surfa
@@ -1860,6 +1864,7 @@ Facts: 2328
   - related: [[project_claude-memory-kit-v0-4-3-release-workflow]], [[project_three-tier-model-delegation-pattern]]
 - [[project_real-markdownlint-output-on-memory-md007-not-md013]] — real-markdownlint-output-on-memory-MD007-not-MD013
   - related: [[project_scratchpad-provenance-format-resolved-keep-inline]], [[project_user-ci-lints-memory-files-gap]]
+- [[project_workflow-changes-require-manual-approval]] — Workflow Changes Require Manual Approval
 - [[project_task-50-research-revisit-gate-and-multi-agent-pattern]] — Task 50 Research-Revisit Gate and Multi-Agent Pattern
   - related: [[project_agent-research-resources-location]], [[project_multi-agent-llm-invocation-research-initiative]], [[project_v0-3-0-released-with-green-quality-gate]]
 - [[project_skill-md-description-block-scalar-format]] — SKILL.md Description Block Scalar Format
@@ -1916,6 +1921,7 @@ Facts: 2328
   - related: [[project_release-workflow-multi-gate-process-0a-0c]], [[project_task-planning-laning-workflow]], [[project_v0-4-1-release-gate-workflow]]
 - [[project_user-principle-don-t-defer-bugs-to-v0-5-glsamg6n]] — User principle: don't defer bugs to v0.5.0, because deferred work doesn't get re
   - related: [[project_user-prefers-to-file-tasks-issues-immedi-nnm9f73k]]
+- [[project_user-retains-tag-command-as-final-manual-gluebadk]] — User retains tag command as final manual step (not automated)
 - [[project_linux-crontab-line-builder-has-newline-injection-gap]] — Linux Crontab Line Builder Has Newline-Injection Gap
 - [[project_resume-fix-l3-promote-timeout-wip-at-4e33935-then-v0-5-0-tag]] — Resume: fix-l3-promote-timeout WIP at 4e33935, then v0.5.0 tag
   - related: [[project_l3-promote-20s-judge-timeout-starves-the-committed-transcrip]], `ceiling-free-compress-callers-used-hook-sized-timeout-d-179`
@@ -1943,6 +1949,7 @@ Facts: 2328
 - [[project_external-proof-allowed-tools-for-mcp-tools-is-a-known-unreso]] — External proof: allowed-tools for MCP tools is a known unresolved CC bug (#17499, #18837→#14956 cluster)
   - related: [[project_best-fix-permissionrequest-hook-auto-approving-mcp-cmk-keeps]], [[project_complete-design-one-permissionrequest-hook-mcp-cmk-skill-mat]], [[project_q1-popup-is-a-cc-2-1-x-change-not-a-kit-regression-q2-allowe]]
 - [[project_requires-overflow-handling-be-comprehens-gsrn46vv]] — Requires overflow handling be comprehensive — don't shift problem from now.md to
+- [[project_atomic-kenforthewin-personal-knowledge-b-gswgs2he]] — atomic/kenforthewin—personal knowledge base in Rust (1,103 commits/8.5 mo, 147 r
 - [[project_next-step-is-a-choice-build-parity-legs-gtcnzeck]] — Next step is a choice: build parity legs first, or resume live cut-gate first to
   - related: [[project_patch-release-live-session-gate-optional]], [[project_user-s-established-practice-is-to-run-a-zyqvkvhz]]
 - [[project_two-bugs-fixed-validation-points-for-session-1-2]] — Two Bugs Fixed—Validation Points for Session 1 & 2
@@ -2267,6 +2274,7 @@ Facts: 2328
   - related: [[project_node-sqlite-migration-decision]]
 - [[project_4-stage-fastapi-build-plan-with-embedded-rules]] — 4-Stage FastAPI Build Plan with Embedded Rules
   - related: [[project_e1-cold-open-test-persona-carries-unprompted]], [[project_kiro-gate-testing-workflow]], [[project_session-1-staged-build-workflow]]
+- [[project_documentation-updates-synchronized-with-feature-prs]] — Documentation Updates Synchronized with Feature PRs
 - [[project_pr-247-merged-with-full-workflow-branch-kluc5f6u]] — PR #247 merged with full workflow: branch → suite run (2485/2485) → two-pass rev
   - related: [[project_pr-357-review-pass-two-complete-all-veri-5j4ct5zr]], [[project_stress-gate-release-workflow]]
 - [[project_verified-codebase-consumers-of-hook-snapshot-fields]] — Verified Codebase Consumers of Hook/Snapshot Fields
@@ -2766,6 +2774,7 @@ Facts: 2328
 - [[project_30s-hook-ceiling-constraint-real-haiku-roll-timing]] — 30s Hook Ceiling Constraint & Real Haiku Roll Timing
   - related: [[project_hook-ceiling-enforces-operation-time-caps]], [[project_kiro-cli-env-passing-limitation]], [[project_sessionstart-hook-ceiling-constrains-synchronous-operations]]
 - [[project_assistant-has-a-pattern-of-running-witho-p9xlpj2x]] — Assistant has a pattern of running without sufficient thought/planning ("running
+- [[project_core-memory-kit-security-model]] — core-memory-kit Security Model
 - [[project_now-md-assistant-cap-precedent]] — NOW_MD_ASSISTANT_CAP Precedent
   - related: [[project_cmk-install-skips-existing-files-cannot-repair-stale-skills]], [[project_compression-spiral-bug-at-three-identical-call-sites]], [[project_durable-tiers-enable-safe-buffer-trimming]]
 - [[project_diagnostic-technique-determine-sonarcloud-issue-origin-repo]] — Diagnostic Technique: Determine SonarCloud Issue Origin (Repo vs Server)
@@ -2864,6 +2873,7 @@ Facts: 2328
 - [[project_memory-format-linting-fix-md007]] — Memory Format Linting Fix (MD007)
   - related: [[project_actual-linter-output-is-md007-not-assume-ra5d4f96]], [[project_md007-is-model-output-indent-not-provenance-format]], [[project_real-markdownlint-output-on-memory-md007-not-md013]]
 - [[project_prefers-terse-step-by-step-instructions-q4ta2sax]] — Prefers terse, step-by-step instructions with time estimates and optional paths
+- [[project_test-environment-configuration]] — Test Environment Configuration
 - [[project_user-asking-so-i-still-dont-understand-w-q69mwahs]] — User asking "so i still dont understand what you built..." despite observing "✓
 - [[project_codemem-validates-multi-cli-auto-detect-approach-in-producti]] — codemem Validates Multi-CLI Auto-Detect Approach in Production
   - related: [[project_auto-detect-priority-chain-proven-from-codemem]], [[project_cloud-api-key-is-industry-standard-multi-cli-is-deliberate-d]], [[project_field-survey-zero-multi-cli-routing-32-projects]]
@@ -2877,6 +2887,7 @@ Facts: 2328
 - [[project_derive-vs-stamp-design-rule]] — Derive-vs-Stamp Design Rule
   - related: [[project_adr-0002-derive-state-from-artifacts-avoid-markers]], [[project_q2-design-rule-gnu-make-4-8-derive-when-wyz57ux4]], [[project_task-done-goal-explicitness-rule]]
 - [[project_verified-clean-security-areas]] — Verified Clean Security Areas
+- [[project_atomic-claims-agent-memory-positioning-b-qb6aj7re]] — atomic claims agent-memory positioning but lacks auto-capture, memory lifecycle
 - [[project_kiro-hook-trust-system-configuration-d-194]] — Kiro Hook Trust System Configuration (D-194)
   - related: [[project_kiro-hook-trust-quirks-design-lessons-d-194]], [[project_post-d194-artifact-update-workflow-for-kiro-trust-fix-verifi]], [[reference_kiro-trusted-commands-auto-approve]]
 - [[project_behavioral-gate-standard-pattern-v0-3-3]] — Behavioral Gate Standard Pattern (v0.3.3)
@@ -2925,6 +2936,7 @@ Facts: 2328
   - related: [[project_diagnostic-test-allow-list-vs-workspace-trust]], [[project_memory-persistence-validation-workflow-end-to-end]], [[project_re-pack-verify-workflow-for-cut-gate-testing]]
 - [[project_research-synthesis-workflow-for-product-improvement]] — Research-Synthesis Workflow for Product Improvement
   - related: [[project_research-adr-build-workflow-for-feature-adoption]], [[project_research-findings-task-filing]]
+- [[project_mock-embedder-fusion-pitfall-and-mitigation]] — Mock-Embedder Fusion Pitfall and Mitigation
 - [[project_github-actions-username-privacy-mask-collision]] — GitHub Actions Username Privacy-Mask Collision
   - related: [[project_fixture-time-bomb-in-cli-backfill-test-2026-07-21]], [[project_npm-test-fragility-under-load]], [[project_sonarcloud-then-in-object-false-positive-schema-fields]]
 - [[project_skill-adoption-verification-standard]] — Skill Adoption Verification Standard
@@ -3119,6 +3131,7 @@ Facts: 2328
 - [[project_cursor-agent-windows-native-support-live-validation]] — Cursor Agent Windows Native Support — Live Validation
 - [[project_claude-memory-kit-captures-dogfood-facts-about-its-own-debug]] — Claude-Memory-Kit Captures Dogfood Facts About Its Own Debugging
   - related: [[project_core-memory-kit-dogfoods-its-own-memory-system]], [[project_memory-system-dogfooding-internal-use-as-test-case]], [[project_skill-review-imported-facts-staleness-bug-fixed]]
+- [[project_per-d-378-green-workflow-green-commit-so-setv7n3v]] — Per D-378, green workflow ≠ green commit; Sonar posts gate as check-run; waiting
 - [[project_extract-shared-discovery-logic-to-prevent-drift]] — Extract Shared Discovery Logic to Prevent Drift
   - related: [[project_cmk-version-bumping-convention]], [[project_project-root-discovery-must-stop-at-home-boundary]], [[project_research-findings-task-filing]]
 - [[project_will-not-skim-the-front-page-will-check-sf3flwm2]] — Will not skim the front page; will check primary sources (code/docs) before clai
@@ -3327,6 +3340,7 @@ Facts: 2328
   - related: [[project_auto-extract-works-on-kiro-confirmed-by-direct-probe-the-not]], [[project_kiro-gate-v0-5-0-complete-all-3-sessions-pass-kit-works-end]]
 - [[project_core-threat-model-xss-through-memory-facts]] — Core Threat Model: XSS Through Memory Facts
   - related: [[feedback_use-c-temp-or-c-tmp-for-test-scratch-never-the-repo-or-home]], [[project_markdown-tokenizer-is-security-critical-in-viewer]], [[project_read-only-guard-switched-to-content-hash-comparison]]
+- [[project_dogfood-memory-tier-and-test-flushing-pattern]] — Dogfood Memory Tier and Test Flushing Pattern
 - [[project_multi-layer-security-screening-on-writes]] — Multi-Layer Security Screening on Writes
   - related: [[project_hook-boundary-implementation-gap-privacy-strip-example]]
 - [[project_kiro-cli-backend-live-probe-confirmed-working]] — Kiro CLI Backend — Live Probe Confirmed Working
@@ -3403,8 +3417,10 @@ Facts: 2328
 - [[project_core-task-is-superimposing-u-mem-s-feedb-ugk5btbf]] — Core task is superimposing U-Mem's feedback loop onto the kit, making it our own
   - related: [[project_the-u-mem-paper-describes-one-holistic-c-uu4aatzf]]
 - [[project_confirmed-shape-b-per-code-repair-book-w-ujhvcxhs]] — Confirmed shape (b)—per-code repair book with confirm-first discipline—for troub
+- [[project_known-bug-classes-in-core-memory-kit]] — Known Bug Classes in core-memory-kit
 - [[project_raw-research-evidence-preservation-vs-synthesis-only-boundar]] — Raw Research Evidence: Preservation vs. Synthesis-Only Boundary
   - related: [[project_2026-07-01-arc-complete-output-inventory-and-at-risk-layer]], [[project_research-cycle-workflow-enumerate-triage-deep-read-synthesiz]]
+- [[project_dry-run-fix-verified-mkdirsync-writefile-ukkmk2xf]] — Dry-run fix verified: `mkdirSync`/`writeFile` are fully behind `if (!dryRun)`; t
 - [[project_v0-3-1-will-release-the-current-feature-ukxw3fn9]] — v0.3.1 will release the current feature batch (live-tested first); v0.3.2 will i
   - related: [[project_d-144-housekeeping-is-the-post-task-129-fams2ltw]], [[project_start-v0-3-2-now-and-include-task-153-ft-tlturyf7]]
 - [[project_canonical-registry-for-persona-search]] — Canonical Registry for Persona Search
@@ -3803,6 +3819,7 @@ Facts: 2328
 - [[project_kit-shell-permission-command-trust-boundary]] — Kit Shell Permission & Command Trust Boundary
   - related: [[project_autopilot-merge-rules-for-install-surface-changes]], [[project_mcp-prompt-gate-only-appears-in-non-default-agent-scenario]], [[project_memory-safety-guard-prevents-agent-bypass-attempts]]
 - [[project_redundant-questioning-asking-the-same-qu-xmmx2qa7]] — Redundant questioning (asking the same question twice) is not how they work; pre
+- [[project_multi-commit-bundling-workflow-for-research-synthesis]] — Multi-Commit Bundling Workflow for Research Synthesis
 - [[project_kiro-cli-rejects-bom-in-agent-config-ps-convertto-json-adds]] — kiro-cli-rejects-bom-in-agent-config-ps-convertto-json-adds-it
   - related: `TRUE-root-cause-kiro-cli-agent-config-wrong-location-no-hooks-fire`, `d198-fix-built-kiro-dir-location-open-file-uri-resolution-question`
 - [[project_context-files-memory-md-index-md-queues-xpe6smr3]] — Context files (MEMORY.md, INDEX.md, queues/review.md) are excluded from release
@@ -4151,6 +4168,7 @@ Facts: 2328
   - related: [[project_kit-identity-a-harness-over-the-harness-the-user-s-framing]], [[project_task-233-adr-0024-memory-search-fix-via-evidence-bearing-hin]]
 - [[project_memory-review-discipline-before-commit]] — Memory Review Discipline Before Commit
   - related: [[feedback_always-fix-markdown-lint-warnings-md022-blanks-around-headin]], [[project_dogfood-decisions-md-committed-post-merge-not-with-feature-p]], [[project_dogfood-memory-architecture-session-recall-vs-authoritative]]
+- [[project_windows-temp-dir-teardown-causes-local-e-a7x2vnjn]] — Windows temp-dir teardown causes local EPERM in cli-install.test.js; ubuntu CI p
 - [[project_task-165a-is-design-decision-linked-to-d-285-not-mechanical]] — Task 165a is design decision linked to D-285, not mechanical fix
   - related: [[project_mcp-prompt-gate-only-appears-in-non-default-agent-scenario]], [[project_mcp-prompt-root-cause-agent-config-kiro-cli-mismatch]], [[project_v0-4-6-release-roadmap]]
 - [[project_user-confirmed-companion-project-approac-aa5s5s2u]] — User confirmed companion project approach for Task 127 aligns with kit philosoph
@@ -4247,6 +4265,7 @@ Facts: 2328
   - related: [[project_current-session-is-test-gate-data-only-n-fhaulu6m]]
 - [[project_release-workflow-pattern]] — Release Workflow Pattern
   - related: [[project_post-merge-workflow-sequence]], [[project_release-trigger-tag-push-publishes]], [[project_version-cut-workflow-pattern]]
+- [[project_deliberate-design-decisions-in-core-memory-kit]] — Deliberate Design Decisions in core-memory-kit
 
 ## reference
 
